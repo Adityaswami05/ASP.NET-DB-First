@@ -1,11 +1,11 @@
 Db first approach
 --------------------
 1. Add Nuget Packages 
-Microsoft.EntityFrameworkCore
-Microsoft.EntityFrameworkCore.SqlServer
+Microsoft.EntityFrameworkCore,
+Microsoft.EntityFrameworkCore.SqlServer,
 Microsoft.EntityFrameworkCore.Tools
 --------------------
-2. Package Manager Console
+2. Package Manager Console::
  Scaffold-DbContext "Data Source=(localdb)\MsSqlLocalDb;Initial Catalog=Yash1;Integrated Security=true" Microsoft.EntityFrameworkCore.SqlServer -OutputDir Models
 Note : read more at https://docs.microsoft.com/en-us/ef/core/managing-schemas/scaffolding?tabs=vs
 --------------------
